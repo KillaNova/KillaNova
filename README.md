@@ -52,7 +52,7 @@ class Eren:
 > Rendered by [my own Python script](https://github.com/KillaNova/KillaNova/blob/main/generate_readme.py) and refreshed every 6h via GitHub Actions. This profile literally runs on my own code.
 
 <!--START_SECTION:btc-->
-💰 **BTC / EUR** &nbsp;`€41,481` &nbsp;·&nbsp; _updated 18 Dec 2026, 12:52 CET_
+💰 **BTC / EUR** &nbsp;`€42,349` &nbsp;·&nbsp; _updated 18 Dec 2026, 18:14 CET_
 <!--END_SECTION:btc-->
 
 <!--START_SECTION:coding-->
