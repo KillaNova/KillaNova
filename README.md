@@ -52,15 +52,15 @@ class Eren:
 > Rendered by [my own Python script](https://github.com/KillaNova/KillaNova/blob/main/generate_readme.py) and refreshed every 6h via GitHub Actions. This profile literally runs on my own code.
 
 <!--START_SECTION:btc-->
-💰 **BTC / EUR** &nbsp;`€45,189` &nbsp;·&nbsp; _updated 22 Dec 2026, 23:40 CET_
+💰 **BTC / EUR** &nbsp;`€44,048` &nbsp;·&nbsp; _updated 23 Dec 2026, 05:25 CET_
 <!--END_SECTION:btc-->
 
 <!--START_SECTION:coding-->
-⏳ **1,717 days** of building on GitHub and counting
+⏳ **1,718 days** of building on GitHub and counting
 <!--END_SECTION:coding-->
 
 <!--START_SECTION:tip-->
-💡 **Tip of the day** — f-strings beat string concatenation every single time.
+💡 **Tip of the day** — The best debugger is a well-placed, well-named variable.
 <!--END_SECTION:tip-->
 
 ---
