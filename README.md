@@ -52,15 +52,15 @@ class Eren:
 > Rendered by [my own Python script](https://github.com/KillaNova/KillaNova/blob/main/generate_readme.py) and refreshed every 6h via GitHub Actions. This profile literally runs on my own code.
 
 <!--START_SECTION:btc-->
-💰 **BTC / EUR** &nbsp;`€48,050` &nbsp;·&nbsp; _updated 31 Dec 2026, 14:46 CET_
+💰 **BTC / EUR** &nbsp;`€47,009` &nbsp;·&nbsp; _updated 01 Jan 2027, 00:01 CET_
 <!--END_SECTION:btc-->
 
 <!--START_SECTION:coding-->
-⏳ **1,726 days** of building on GitHub and counting
+⏳ **1,727 days** of building on GitHub and counting
 <!--END_SECTION:coding-->
 
 <!--START_SECTION:tip-->
-💡 **Tip of the day** — If it's not in version control, it doesn't exist.
+💡 **Tip of the day** — A function that does one thing is easier to test, name, and trust.
 <!--END_SECTION:tip-->
 
 ---
